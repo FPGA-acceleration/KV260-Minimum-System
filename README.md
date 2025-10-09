@@ -6,7 +6,7 @@ Run it by
 ```bash
 vivado -mode batch -source build_kv260_demo.tcl
 ```
-To monitor the process,run it by  
+To monitor the process, run it by(recommended)  
 ```bash
 vivado -mode gui -source build_kv260_demo.tcl
 ```
